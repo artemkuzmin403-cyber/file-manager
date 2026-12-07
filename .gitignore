@@ -1,0 +1,8 @@
+.gradle/
+build/
+logs/
+.idea/
+*.iml
+out/
+# локальный путь к JDK, у каждого свой
+gradle.properties
